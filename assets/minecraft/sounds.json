@@ -1,0 +1,11 @@
+{
+  "block.wood.break": {
+    "sounds": [
+      "block/wood/break1",
+      "block/wood/break2",
+      "block/wood/break3",
+      "block/wood/break4",
+      "block/wood/break5"
+    ]
+  }
+}
