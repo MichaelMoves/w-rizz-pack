@@ -2,7 +2,7 @@
   "block.portal.ambient": {
     "sounds": [
       {
-        "name": "ambient/nether/nether_wastes/loop",
+        "name": "portal/portal",
         "volume": 0.15
       }
     ]
@@ -10,7 +10,7 @@
   "block.portal.travel": {
     "sounds": [
       {
-        "name": "entity/endermen/portal",
+        "name": "portal/travel",
         "volume": 0.2
       }
     ]
@@ -18,7 +18,7 @@
   "block.portal.trigger": {
     "sounds": [
       {
-        "name": "entity/endermen/portal",
+        "name": "portal/trigger",
         "volume": 0.2
       }
     ]
