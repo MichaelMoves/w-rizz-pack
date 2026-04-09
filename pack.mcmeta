@@ -1,8 +1,7 @@
 {
     "pack": {
-        "pack_format": 84,
-        "min_format": 1,
-        "max_format": 84,
-        "description": "Lower nether portal sounds"
+        "description": "Quieter nether portal, easy to see ores, better disc",
+        "min_format": 84,
+        "max_format": 84
     }
 }
